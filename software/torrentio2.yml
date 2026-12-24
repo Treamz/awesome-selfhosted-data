@@ -1,0 +1,11 @@
+name: Torrentio2
+website_url: https://torrentio.treamz.me
+source_code_url: https://github.com/Treamz/torrentio-addon
+description: Stremio addon that serves torrent streams from a database of scraped torrent providers, with optional debrid support (RealDebrid, Premiumize, AllDebrid, TorBox, Put.io).
+licenses:
+  - Apache-2.0
+platforms:
+  - Nodejs
+  - Docker
+tags:
+  - Media Streaming - Video Streaming
